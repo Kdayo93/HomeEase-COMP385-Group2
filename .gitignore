@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+venv/
+.venv*/
+node_modules/
+.pytest_cache/
+*.sqlite3
+*.sqlite
+*.db
+*.sqlite3-*
+*.db-*
+.DS_Store
+desktop.ini
