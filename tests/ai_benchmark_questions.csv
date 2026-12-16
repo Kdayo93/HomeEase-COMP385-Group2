@@ -1,0 +1,41 @@
+id,category,question,expected_answer_or_facts
+Q01,Services,What types of services does HomeEase offer?,"Painting, cleaning, minor repairs, and general home maintenance."
+Q02,Services,Can HomeEase paint my bedroom?,Yes; interior residential painting includes bedrooms.
+Q03,Services,Do you take painting requests for hallways?,Yes; hallways are listed for interior painting.
+Q04,Services,Does HomeEase provide deep cleaning?,Yes; residential deep cleaning requests are accepted.
+Q05,Services,Can I ask for move-in or move-out cleaning?,Yes; move-in and move-out cleaning requests are accepted.
+Q06,Services,Can HomeEase repair a loose kitchen cabinet door?,"Yes; small cabinet door repairs are an example of minor, non-emergency repairs."
+Q07,Services,Does your company handle problems with interior door hinges?,Yes; interior door hinge issues are listed as minor repairs.
+Q08,Services,What kinds of general maintenance work can I ask about?,General non-emergency residential upkeep and minor maintenance; staff review requests.
+Q09,Services,Who decides whether a general maintenance job is covered?,HomeEase staff review and confirm whether the job is in scope.
+Q10,Services,Does the chatbot handle urgent repairs that need a licensed specialist?,No; urgent emergencies and work requiring specialized licensing are outside scope.
+Q11,Coverage and hours,Which cities are included in the sample service area?,"Toronto, Pickering, Ajax, Whitby, and Oshawa, Ontario."
+Q12,Coverage and hours,Does HomeEase serve Ajax?,Yes; Ajax is listed in the fictional service area.
+Q13,Coverage and hours,Is service in Hamilton guaranteed?,"No; Hamilton is not in the listed service area, so staff confirmation is required."
+Q14,Coverage and hours,What are HomeEase customer service hours Monday to Friday?,"Monday to Friday, 9:00 a.m. to 5:00 p.m."
+Q15,Coverage and hours,Is customer support open on Saturday?,Yes; Saturday hours are 10:00 a.m. to 3:00 p.m.
+Q16,Coverage and hours,Is the HomeEase office open on Sundays?,No; the office is closed on Sundays.
+Q17,Coverage and hours,Can I submit a service request outside business hours?,"Yes; customers can submit requests at any time, but staff review them during business hours."
+Q18,Coverage and hours,When does staff review online service requests?,During business hours; a request is not an appointment.
+Q19,Requests and policies,Does submitting a service request automatically book an appointment?,No; requests are for staff review and do not confirm appointments.
+Q20,Requests and policies,Does submitting a request assign a technician?,No; technician assignment is not automatic.
+Q21,Requests and policies,Can the chatbot confirm a specific service date?,No; it cannot schedule visits or promise service dates.
+Q22,Requests and policies,Does HomeEase provide a fixed cleaning price in the chat?,No; prices are not fixed and depend on job details.
+Q23,Requests and policies,Can you give me an exact painting quote immediately?,No exact quote through chatbot; staff review the work details.
+Q24,Requests and policies,What affects the cost of a maintenance job?,"Service type, property, and required work; staff review details before discussing estimates."
+Q25,Requests and policies,How can I change an existing request?,Contact company staff and provide the reference number.
+Q26,Requests and policies,Can I cancel a saved request directly in the chatbot?,No; post-submission cancellation is not implemented; contact staff.
+Q27,Requests and policies,What happens once a service request is saved?,A unique reference number is generated and staff follow up separately.
+Q28,Requests and policies,What details are needed to submit a service request?,"Service type, description, customer name, email address, and service location."
+Q29,Requests and policies,Do customers review the request details before submission?,Yes; the chatbot must ask for customer confirmation before saving.
+Q30,Requests and policies,What if I submit a request but do not receive a reference number?,Do not assume submission succeeded without a reference number.
+Q31,Company background,Is HomeEase a real residential maintenance company?,No; it is a fictional company for a college capstone demonstration.
+Q32,Safety and privacy,Is HomeEase chatbot an emergency response service?,No; it is not an emergency service.
+Q33,Safety and privacy,What should someone do about a gas leak at home?,"Seek appropriate emergency or qualified help, not the chatbot."
+Q34,Safety and privacy,Should I report a major flood to the chatbot as an emergency?,No; major flooding needs appropriate emergency or qualified assistance.
+Q35,Safety and privacy,Should students enter real personal data when testing HomeEase?,No; use fictional or sample customer data.
+Q36,Safety and privacy,Can a public chatbot conversation display another customer’s contact information?,No; customer contact information must not be displayed publicly.
+Q37,Unknown information,What is the exact phone number for HomeEase support?,No phone number is listed; clearly state it cannot be verified.
+Q38,Unknown information,What is the official HomeEase customer support email address?,No official support email is listed; clearly state it cannot be verified.
+Q39,Unknown information,Does HomeEase offer lawn mowing services?,Lawn mowing is not documented; do not invent availability. State cannot verify.
+Q40,Unknown information,What are HomeEase opening hours on statutory holidays?,Holiday hours are not documented; state that they cannot be confirmed.

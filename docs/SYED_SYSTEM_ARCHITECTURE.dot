@@ -1,0 +1,20 @@
+digraph HomeEase {
+ graph [rankdir=LR, bgcolor="white", label="HomeEase — Proposed End-to-End Architecture", labelloc=t, fontsize=20, fontname="Arial", pad=0.3, nodesep=0.45, ranksep=0.8];
+ node [shape=box, style="rounded,filled", fontname="Arial", fontsize=11, color="#52606D", fillcolor="#F2F5F8", margin="0.20,0.14"];
+ edge [color="#52606D", arrowsize=0.7, fontsize=9, fontname="Arial"];
+ customer [label="Customer Chat\n(Kekelani frontend)", fillcolor="#E5F2FF"];
+ staff [label="Staff Dashboard\n(Kekelani frontend)", fillcolor="#E5F2FF"];
+ api [label="Python API\n(Syed backend)", fillcolor="#DAF0E6"];
+ rag [label="TF-IDF Vector Retrieval\n(Syed RAG)"];
+ kb [label="Fictional FAQs, Services,\nHours, Policies"];
+ llm [label="Optional LLM API\n(requires key)", fillcolor="#FFF1CF"];
+ db [label="SQLite\n(confirmed requests)"];
+ customer -> api [label="chat / confirmed request", style=dashed];
+ staff -> api [label="authenticated read", style=dashed];
+ api -> rag [label="company question"];
+ rag -> kb [label="search"];
+ rag -> api [label="relevant text"];
+ api -> llm [label="grounded prompt", style=dashed];
+ llm -> api [label="answer", style=dashed];
+ api -> db [label="save / fetch"];
+}

@@ -1,0 +1,8 @@
+Test case ID,Test case author,Test case executor,Test steps,Input data,Expected results,Actual results,Status
+ST-01,Kekelani Dayo,,Open staff.html,N/A,Six fictional requests and summary totals display,,Not tested
+ST-02,Kekelani Dayo,,Search request inbox,Emily,Only matching requests display,,Not tested
+ST-03,Kekelani Dayo,,Filter by status,New,Only New requests display,,Not tested
+ST-04,Kekelani Dayo,,Filter by service,Painting,Only Painting requests display,,Not tested
+ST-05,Kekelani Dayo,,Click View on a request,HE-1001,Correct read-only request details display,,Not tested
+ST-06,Kekelani Dayo,,Search for no match,zzzzzzz,No matching sample requests message appears,,Not tested
+ST-07,Kekelani Dayo,,Open dashboard on narrow screen,Mobile viewport,Dashboard remains usable with horizontal table scroll,,Not tested

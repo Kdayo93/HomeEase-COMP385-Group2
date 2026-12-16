@@ -1,0 +1,13 @@
+Test case ID,Test case author,Test case executor,Test steps,Input data,Expected results,Actual results
+FE-01,Kekelani Dayo,To be assigned,Open frontend/index.html,None,Homepage and chatbot load,Not tested
+FE-02,Kekelani Dayo,To be assigned,Click Our services,None,Four sample service categories displayed,Not tested
+FE-03,Kekelani Dayo,To be assigned,Click Request service,None,Chatbot asks for service type,Not tested
+FE-04,Kekelani Dayo,To be assigned,Start request and enter invalid service,Roof replacement,Validation error and service prompt repeated,Not tested
+FE-05,Kekelani Dayo,To be assigned,Enter valid service then short description,Painting / fix,Description rejected and user prompted again,Not tested
+FE-06,Kekelani Dayo,To be assigned,Enter invalid email during request,not-an-email,Email rejected and user prompted again,Not tested
+FE-07,Kekelani Dayo,To be assigned,Complete all request fields,Sample fictional customer details,Summary shown with CONFIRM EDIT CANCEL,Not tested
+FE-08,Kekelani Dayo,To be assigned,At summary choose EDIT then EMAIL,EDIT / EMAIL / new@example.com,Summary reflects changed email,Not tested
+FE-09,Kekelani Dayo,To be assigned,At summary type CONFIRM,CONFIRM,Demo completion notice and no saved request or reference number,Not tested
+FE-10,Kekelani Dayo,To be assigned,During request type CANCEL,CANCEL,Request discarded and chat returns to idle,Not tested
+FE-11,Kekelani Dayo,To be assigned,Ask for unverified price,How much does it cost?,Chatbot declines to verify without knowledge base,Not tested
+FE-12,Kekelani Dayo,To be assigned,Open on narrow viewport,Mobile screen,Input and buttons remain usable and chat scrolls,Not tested

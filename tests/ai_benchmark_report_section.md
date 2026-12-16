@@ -1,0 +1,3 @@
+## AI Accuracy and Response-Time Evaluation
+
+We tested the HomeEase chatbot using 40 questions based on its five fictional company documents. The backend used Ollama with Qwen 2.5 (3B) and the project's TF-IDF/cosine-similarity retrieval system. After a warm-up question, we measured the response time for each API call and manually checked the answers against the approved company information. 34 of 40 answers were accurate and company-grounded (85.0%), meeting our 85% accuracy target. 40 of 40 responses arrived within 10 seconds (100.0%), meeting the 90% response-time target. 39 responses used the reported llm_rag mode. These results cover backend question answering only; service-request completion and complete frontend integration need separate testing.

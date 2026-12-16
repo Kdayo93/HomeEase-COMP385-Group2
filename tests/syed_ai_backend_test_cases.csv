@@ -1,0 +1,18 @@
+ID,Test description,Test input,Expected result,Actual result,Status
+AI-01,Company services question,What services do you offer?,Retrieved approved company text and sources,Retrieved knowledge base answer and source list,PASS — automated local test
+AI-02,Business hours question,What are your business hours?,Retrieve the hours section,Retrieved hours with Monday listed,PASS — automated local test
+AI-03,Unanswerable question,Quantum teleportation entropy,Decline unsupported answer,Returned unverified mode with no sources,PASS — automated local test
+AI-04,Service intent identification,Submit a service request,Identify intent without saving,Returned workflow hint; no ticket created,PASS — automated local test
+API-01,Valid service request,Fictional cleaning request,201 Created with unique reference number,Saved request with HE- prefix,PASS — automated local test
+API-02,Invalid service request,Missing / invalid field,422 and no saved record,Rejected invalid requests,PASS — automated local test
+DB-01,Unique references,Four requests submitted,Four distinct reference numbers,Four unique references generated,PASS — automated local test
+SEC-01,Staff endpoint without token,No bearer token,Deny access,401 authentication required,PASS — automated local test
+SEC-02,Staff endpoint with wrong token,Incorrect bearer token,Deny access,401 authentication required,PASS — automated local test
+SEC-03,Staff endpoint with valid token,Configured bearer token,Return saved request records,Returned saved fictional records,PASS — automated local test
+AI-05,LLM provider mock,Mocked API success,LLM result returned with mode llm_rag,Mocked response returned,PASS — mock only
+AI-06,LLM provider failure mock,Mocked API exception,Fallback to local retrieval,Returned retrieval_fallback mode,PASS — mock only
+AI-07,Live LLM with real provider,Real LLM API access,Accurate source-grounded response,Not tested — provider not configured,NOT TESTED
+INT-01,Chat frontend to backend,Customer asks question in website,Browser displays backend RAG response,Not tested — separate frontend demo,NOT TESTED
+INT-02,Confirmed service request integration,Customer confirms frontend form,Browser receives actual reference number,Not tested — separate frontend demo,NOT TESTED
+INT-03,Staff dashboard live integration,Staff authenticated browser session,Dashboard shows saved API requests,Not tested — separate frontend demo,NOT TESTED
+PERF-01,Accuracy and latency benchmark,40 questions and timing,"At least 85% accurate, 90% replies <=10 seconds",Not tested — combined benchmark pending,NOT TESTED

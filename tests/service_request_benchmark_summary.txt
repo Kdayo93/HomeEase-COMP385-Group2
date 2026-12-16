@@ -1,0 +1,16 @@
+HOME EASE — SERVICE-REQUEST BACKEND EVALUATION
+==============================================
+Method: 20 different valid service requests through the FastAPI test client; confirmed HTTP 201, unique reference, and saved details using an authorized staff API.
+Database: isolated temporary SQLite file; the project's regular database was NOT changed.
+Successful valid requests: 20/20 = 100.0%
+90% request-completion target: MET
+Additional invalid-input/access checks: 7/7 passed
+  PASS: invalid email
+  PASS: unsupported service
+  PASS: too-short description
+  PASS: too-short location
+  PASS: missing customer name
+  PASS: staff access without token rejected
+  PASS: all 20 requests visible to authorized staff
+
+LIMITATION: This tests backend submission, validation, persistence, and staff retrieval only. Customer confirmation and the real frontend-to-backend workflow must be tested separately with Kekelani.
